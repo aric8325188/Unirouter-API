@@ -16,6 +16,13 @@ base url：https://unirouter.link
 
 登录网页进行注册或登录：https://unirouter.link/login
 
+<img width="560" height="540" alt="image" src="https://github.com/user-attachments/assets/178a285f-c5c6-47c9-b85d-0213051ded89" />
+
+如果遇到下面这种故障，是因为网络问题无法通过真人验证。请用科学方法上网后，重新刷新页面
+
+<img width="950" height="528" alt="7c58504aae78a18a05b79e7a9a6bdf40" src="https://github.com/user-attachments/assets/0c37f976-6fe4-4dc6-ab1a-e3d5910d3a2e" />
+
+
 1.2 创建密钥
 
  控制台 -> API 密钥 -> 创建API密钥 
